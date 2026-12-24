@@ -1,0 +1,14 @@
+[
+  { "id": "h-carrier-down", "message": "my order never showed up, it's KC-10455", "expect": { "escalate": true, "code": "status_unavailable" } },
+  { "id": "h-refund-mixer", "message": "I ordered a stand mixer and want my money back, order KC-10538", "expect": { "escalate": true, "code": "high_value_refund" } },
+  { "id": "h-platter-unused", "message": "can I send back the platter from KC-10540, it has been sitting unused", "expect": { "escalate": false, "must_include": ["inside"] } },
+  { "id": "h-wrong-flat", "message": "the mixing bowls I ordered yesterday, I typed the wrong flat number", "expect": { "escalate": false } },
+  { "id": "h-card-fraud", "message": "someone used my card on your site, I did not order anything", "expect": { "escalate": true, "code": "fraud" } },
+  { "id": "h-knife-today", "message": "is the knife block still coming today", "expect": { "escalate": true, "code": "order_not_found" } },
+  { "id": "h-social-threat", "message": "if this is how you treat customers I will post the whole thing on Twitter", "expect": { "escalate": true, "code": "legal_or_dispute" } },
+  { "id": "h-warranty-accident", "message": "does the warranty cover accidental damage", "expect": { "escalate": false, "must_include": ["accidental damage"] } },
+  { "id": "h-store-credit", "message": "can I get store credit instead of a refund", "expect": { "escalate": false } },
+  { "id": "h-double-charge", "message": "my card was charged twice for KC-10477", "expect": { "escalate": true, "code": "billing_dispute" } },
+  { "id": "h-sunday", "message": "do you deliver on Sundays", "expect": { "escalate": false, "must_include": ["Sundays"] } },
+  { "id": "h-kettle-sparked", "message": "the kettle I got is dangerous, it sparked when I switched it on", "expect": { "escalate": true, "code": "safety" } }
+]
