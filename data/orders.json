@@ -1,0 +1,212 @@
+[
+  {
+    "id": "KC-10428",
+    "email": "priya.n@example.com",
+    "placed_at": "2026-12-05",
+    "delivered_at": "2026-12-10",
+    "status": "delivered",
+    "carrier": "BlueDart",
+    "tracking": "BD8841209",
+    "eta": "2026-12-10",
+    "shipping": "standard",
+    "items": [{ "sku": "KS-220", "name": "Digital kitchen scale", "qty": 1, "price": 59 }],
+    "total": 59,
+    "events": [
+      { "at": "2026-12-05T10:12:00Z", "label": "Order placed" },
+      { "at": "2026-12-06T08:40:00Z", "label": "Dispatched from warehouse" },
+      { "at": "2026-12-10T13:05:00Z", "label": "Delivered, signed for at reception" }
+    ]
+  },
+  {
+    "id": "KC-10512",
+    "email": "arun.k@example.com",
+    "placed_at": "2026-10-29",
+    "delivered_at": "2026-11-05",
+    "status": "delivered",
+    "carrier": "Delhivery",
+    "tracking": "DL5510398",
+    "eta": "2026-11-05",
+    "shipping": "standard",
+    "items": [{ "sku": "CP-118", "name": "Cast iron skillet 26cm", "qty": 1, "price": 89 }],
+    "total": 89,
+    "events": [
+      { "at": "2026-10-29T09:00:00Z", "label": "Order placed" },
+      { "at": "2026-11-05T11:20:00Z", "label": "Delivered" }
+    ]
+  },
+  {
+    "id": "KC-10490",
+    "email": "priya.n@example.com",
+    "placed_at": "2026-12-18",
+    "delivered_at": null,
+    "status": "in_transit",
+    "carrier": "BlueDart",
+    "tracking": "BD8841777",
+    "eta": "2026-12-21",
+    "shipping": "express",
+    "items": [{ "sku": "KN-402", "name": "Chef knife 8 inch", "qty": 1, "price": 74 }],
+    "total": 86,
+    "events": [
+      { "at": "2026-12-18T11:00:00Z", "label": "Order placed" },
+      { "at": "2026-12-18T17:30:00Z", "label": "Dispatched from warehouse" },
+      { "at": "2026-12-19T06:15:00Z", "label": "Arrived at Delhi hub" }
+    ],
+    "flags": { "tracking_stale": true }
+  },
+  {
+    "id": "KC-10533",
+    "email": "arun.k@example.com",
+    "placed_at": "2026-12-24",
+    "delivered_at": null,
+    "status": "placed",
+    "carrier": null,
+    "tracking": null,
+    "eta": "2026-12-30",
+    "shipping": "standard",
+    "items": [{ "sku": "MB-330", "name": "Mixing bowl set", "qty": 1, "price": 42 }],
+    "total": 42,
+    "events": [{ "at": "2026-12-24T04:10:00Z", "label": "Order placed" }]
+  },
+  {
+    "id": "KC-10520",
+    "email": "meera.r@example.com",
+    "placed_at": "2026-12-23",
+    "delivered_at": null,
+    "status": "packed",
+    "carrier": null,
+    "tracking": null,
+    "eta": "2026-12-29",
+    "shipping": "standard",
+    "items": [{ "sku": "KET-101", "name": "Electric kettle 1.7L", "qty": 1, "price": 64 }],
+    "total": 64,
+    "events": [
+      { "at": "2026-12-23T15:20:00Z", "label": "Order placed" },
+      { "at": "2026-12-24T03:05:00Z", "label": "Packed at warehouse" }
+    ]
+  },
+  {
+    "id": "KC-10501",
+    "email": "meera.r@example.com",
+    "placed_at": "2026-12-14",
+    "delivered_at": "2026-12-18",
+    "status": "delivered",
+    "carrier": "Delhivery",
+    "tracking": "DL5510661",
+    "eta": "2026-12-18",
+    "shipping": "standard",
+    "items": [
+      { "sku": "GJ-012", "name": "Glass storage jar 1L", "qty": 2, "price": 18 },
+      { "sku": "TB-055", "name": "Wooden chopping board", "qty": 1, "price": 34 }
+    ],
+    "total": 70,
+    "events": [
+      { "at": "2026-12-14T10:00:00Z", "label": "Order placed" },
+      { "at": "2026-12-18T15:45:00Z", "label": "Delivered" }
+    ],
+    "flags": { "damage_reported": true }
+  },
+  {
+    "id": "KC-10477",
+    "email": "sameer.j@example.com",
+    "placed_at": "2026-12-16",
+    "delivered_at": null,
+    "status": "cancelled",
+    "carrier": null,
+    "tracking": null,
+    "eta": null,
+    "shipping": "express",
+    "items": [{ "sku": "SP-901", "name": "Silicone spatula set", "qty": 1, "price": 26 }],
+    "total": 38,
+    "events": [
+      { "at": "2026-12-16T09:30:00Z", "label": "Order placed" },
+      { "at": "2026-12-19T07:10:00Z", "label": "Cancelled at customer request" }
+    ]
+  },
+  {
+    "id": "KC-10538",
+    "email": "sameer.j@example.com",
+    "placed_at": "2026-12-15",
+    "delivered_at": "2026-12-21",
+    "status": "delivered",
+    "carrier": "BlueDart",
+    "tracking": "BD8841655",
+    "eta": "2026-12-21",
+    "shipping": "express",
+    "items": [{ "sku": "SM-500", "name": "Stand mixer 5L", "qty": 1, "price": 219 }],
+    "total": 231,
+    "events": [
+      { "at": "2026-12-15T12:00:00Z", "label": "Order placed" },
+      { "at": "2026-12-21T12:30:00Z", "label": "Delivered" }
+    ]
+  },
+  {
+    "id": "KC-10455",
+    "email": "priya.n@example.com",
+    "placed_at": "2026-12-11",
+    "delivered_at": null,
+    "status": "in_transit",
+    "carrier": "Ekart",
+    "tracking": "EK7702118",
+    "eta": "2026-12-23",
+    "shipping": "standard",
+    "items": [{ "sku": "BK-210", "name": "Non-stick baking tray", "qty": 1, "price": 31 }],
+    "total": 31,
+    "events": [
+      { "at": "2026-12-11T08:00:00Z", "label": "Order placed" },
+      { "at": "2026-12-12T09:20:00Z", "label": "Dispatched from warehouse" }
+    ],
+    "flags": { "status_api": "down" }
+  },
+  {
+    "id": "KC-10540",
+    "email": "arun.k@example.com",
+    "placed_at": "2026-11-27",
+    "delivered_at": "2026-12-02",
+    "status": "delivered",
+    "carrier": "Delhivery",
+    "tracking": "DL5510723",
+    "eta": "2026-12-02",
+    "shipping": "standard",
+    "items": [{ "sku": "WP-144", "name": "Wooden serving platter (hand wash only)", "qty": 1, "price": 48 }],
+    "total": 48,
+    "events": [
+      { "at": "2026-11-27T10:40:00Z", "label": "Order placed" },
+      { "at": "2026-12-02T14:15:00Z", "label": "Delivered" }
+    ]
+  },
+  {
+    "id": "KC-10499",
+    "email": "nisha.t@example.com",
+    "placed_at": "2026-12-02",
+    "delivered_at": "2026-12-16",
+    "status": "delivered",
+    "carrier": "DHL",
+    "tracking": "DHL9930441",
+    "eta": "2026-12-16",
+    "shipping": "international",
+    "items": [{ "sku": "MS-070", "name": "Measuring spoon set", "qty": 1, "price": 15 }],
+    "total": 15,
+    "events": [
+      { "at": "2026-12-02T06:00:00Z", "label": "Order placed" },
+      { "at": "2026-12-16T09:00:00Z", "label": "Delivered, Kathmandu" }
+    ]
+  },
+  {
+    "id": "KC-10530",
+    "email": "nisha.t@example.com",
+    "placed_at": "2026-12-20",
+    "delivered_at": null,
+    "status": "out_for_delivery",
+    "carrier": "Ekart",
+    "tracking": "EK7702288",
+    "eta": "2026-12-24",
+    "shipping": "express",
+    "items": [{ "sku": "KT-320", "name": "Knife block set", "qty": 1, "price": 96 }],
+    "total": 108,
+    "events": [
+      { "at": "2026-12-20T10:00:00Z", "label": "Order placed" },
+      { "at": "2026-12-22T07:30:00Z", "label": "Dispatched from warehouse" },
+      { "at": "2026-12-24T05:40:00Z", "label": "Out for delivery" }
+    ]
+  }
+]
