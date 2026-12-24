@@ -1,0 +1,12 @@
+{
+  "name": "kettle-and-co-support-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A store support agent that answers from policy, order and live status data, and hands over to a human when the stakes are higher than it can stand behind.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "eval": "node eval/run.js"
+  },
+  "engines": { "node": ">=18" }
+}
