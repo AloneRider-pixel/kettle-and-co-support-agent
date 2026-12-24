@@ -1,0 +1,116 @@
+[
+  {
+    "id": "returns.window",
+    "title": "Return window",
+    "tags": ["return", "returns", "send back", "refund", "exchange", "days"],
+    "text": "Unused items in their original packaging can be returned within 30 days of delivery for a full refund. The 30 days run from the delivery date recorded on the order, not from the order date. Items bought on sale at 40 percent off or more are returnable within 14 days. After the window closes we cannot accept a return unless the item is faulty, in which case the warranty policy applies."
+  },
+  {
+    "id": "returns.condition",
+    "title": "Condition an item must be in to return it",
+    "tags": ["return", "used", "packaging", "condition", "tags", "worn"],
+    "text": "Returned items must be unused and undamaged, with all original packaging, manuals and accessories. Cookware that has been used on a hob, and any item that has been washed, cannot be resold and is not returnable unless it arrived faulty. Missing packaging is accepted but a restocking fee may apply."
+  },
+  {
+    "id": "returns.nonreturnable",
+    "title": "Items that cannot be returned",
+    "tags": ["non-returnable", "final sale", "hygiene", "custom", "gift card", "perishable"],
+    "text": "The following cannot be returned: gift cards, perishable food items, personalised or engraved items, and hygiene products once their seal is broken. Final sale items are marked as such on the product page and are not returnable. These items can still be replaced if they arrive damaged."
+  },
+  {
+    "id": "refunds.timing",
+    "title": "When a refund reaches the customer",
+    "tags": ["refund", "money back", "how long", "bank", "credit"],
+    "text": "Once a returned item is received and inspected, refunds are issued to the original payment method within 5 to 7 business days. Card refunds can take a further 3 to 5 business days to appear on a statement, depending on the bank. Cash on delivery orders are refunded by bank transfer and need the account details confirmed by the customer."
+  },
+  {
+    "id": "refunds.restocking",
+    "title": "Restocking fee",
+    "tags": ["restocking fee", "fee", "deduction", "missing packaging"],
+    "text": "A restocking fee of 10 percent of the item price applies when an item is returned without its original packaging, or with accessories missing. No restocking fee applies to faulty items, to items damaged in transit, or to orders where the wrong item was shipped."
+  },
+  {
+    "id": "refunds.approval",
+    "title": "Refunds and compensation that need a supervisor",
+    "tags": ["approval", "supervisor", "high value", "goodwill", "compensation", "exception"],
+    "text": "Support agents can approve refunds and goodwill credit up to 75 US dollars per order. Anything above 75 dollars, any refund on an order older than 90 days, and any exception to a published policy must be approved by a support supervisor before it is promised to the customer. Agents must not promise an outcome they cannot approve."
+  },
+  {
+    "id": "shipping.times",
+    "title": "Delivery times",
+    "tags": ["shipping", "delivery", "how long", "standard", "express", "eta", "sunday", "weekend", "public holiday"],
+    "text": "Standard delivery takes 4 to 6 business days and is free on orders over 50 dollars. Express delivery takes 1 to 2 business days and costs 12 dollars. Orders placed after 2 pm are dispatched the next business day. Delivery estimates shown at checkout exclude weekends and public holidays. We do not deliver on Sundays or public holidays."
+  },
+  {
+    "id": "shipping.tracking",
+    "title": "Tracking an order",
+    "tags": ["track", "tracking", "where is my order", "status", "carrier", "shipped"],
+    "text": "A tracking number is emailed when an order is dispatched. Tracking events can lag the carrier by up to 12 hours. If tracking has not updated for more than 5 business days, the parcel is treated as delayed and support can open a carrier investigation."
+  },
+  {
+    "id": "shipping.delayed",
+    "title": "Delayed parcels",
+    "tags": ["delayed", "late", "not arrived", "stuck", "lost"],
+    "text": "A parcel is officially delayed when it is more than 2 business days past its estimated delivery date. Support can open a carrier trace at that point. A parcel is declared lost when there has been no tracking movement for 10 business days, and at that point the customer can choose a replacement or a full refund."
+  },
+  {
+    "id": "damaged.onarrival",
+    "title": "Items damaged on arrival, missing, or wrong",
+    "tags": ["damaged", "broken", "cracked", "missing", "wrong item", "not what I ordered"],
+    "text": "Items that arrive damaged, missing from the box, or different from what was ordered are replaced or refunded in full, including delivery charges, and no restocking fee applies. Damage must be reported within 7 days of delivery with a photo of the item and the packaging. These cases are handled by the support team rather than the automated returns flow, and the customer should not be asked to return a damaged item before a replacement is arranged."
+  },
+  {
+    "id": "warranty.cover",
+    "title": "Warranty cover",
+    "tags": ["warranty", "guarantee", "faulty", "stopped working", "defect", "repair"],
+    "text": "Electrical and cookware items carry a 12 month manufacturer warranty from delivery. Warranty cover is for manufacturing defects, not for accidental damage, normal wear, or damage from misuse such as dishwasher use on hand wash only items. A warranty claim needs the order number and, where possible, a photo or short video of the fault."
+  },
+  {
+    "id": "cancellations.before",
+    "title": "Cancelling an order",
+    "tags": ["cancel", "cancellation", "changed my mind", "before dispatch"],
+    "text": "Orders can be cancelled free of charge until they are dispatched. Once an order is packed or shipped it cannot be cancelled, but it can be returned under the returns policy after delivery. Cancelled orders are refunded in full within 5 to 7 business days."
+  },
+  {
+    "id": "changes.address",
+    "title": "Changing an address or an item after ordering",
+    "tags": ["change address", "wrong address", "edit order", "add item"],
+    "text": "A delivery address can be changed only while an order is still in the placed state, before packing. After packing, the address cannot be changed and the parcel must be refused at delivery or returned. Items cannot be added to an existing order; a second order is needed."
+  },
+  {
+    "id": "payments.methods",
+    "title": "Payment methods",
+    "tags": ["payment", "card", "upi", "cod", "cash on delivery", "failed payment"],
+    "text": "We accept credit and debit cards, UPI, net banking and cash on delivery. Cash on delivery is available on orders up to 200 dollars. If a payment fails but money appears to leave the account, the authorisation is released by the bank within 5 to 7 business days and is not a charge."
+  },
+  {
+    "id": "pricematch.rule",
+    "title": "Price match and price drops",
+    "tags": ["price match", "cheaper", "price drop", "discount after"],
+    "text": "We price match our own website only. If an item drops in price within 7 days of the order date, the difference is refunded on request. We do not match other retailers, marketplace sellers, or coupon prices. A price match is applied as a refund to the original payment method."
+  },
+  {
+    "id": "giftcards.terms",
+    "title": "Gift cards",
+    "tags": ["gift card", "voucher", "balance", "expire"],
+    "text": "Gift cards are valid for 24 months from issue, cannot be exchanged for cash, and cannot be returned. Gift card balance is applied before any card payment at checkout."
+  },
+  {
+    "id": "international.customs",
+    "title": "International orders",
+    "tags": ["international", "customs", "duty", "abroad", "overseas"],
+    "text": "We ship to 14 countries. International delivery takes 7 to 14 business days. Customs duty and import tax are paid by the customer and are not refundable by us. International orders can be returned but return shipping is paid by the customer unless the item arrived damaged or faulty."
+  },
+  {
+    "id": "privacy.data",
+    "title": "Personal data requests",
+    "tags": ["data", "privacy", "delete my data", "gdpr", "personal information"],
+    "text": "Requests to access, correct or delete personal data are handled by the privacy team and must be routed to them rather than answered by support. Support agents confirm the request has been logged and give the customer the privacy team address, privacy@kettleandco.example, but do not action it."
+  },
+  {
+    "id": "contact.human",
+    "title": "Reaching a person",
+    "tags": ["human", "agent", "person", "supervisor", "manager", "complaint"],
+    "text": "A customer can ask for a human at any point and the request is honoured immediately, without further questioning. Complaints that have already been raised twice on the same order go to a human by default."
+  }
+]
