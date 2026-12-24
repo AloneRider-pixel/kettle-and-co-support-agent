@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kettle &amp; Co. support agent</title>
+<meta name="description" content="A store support agent that answers from policy, order and live status data, and hands over to a person when it should not answer on its own." />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="dot"></span>
+    <div>
+      <h1>Kettle &amp; Co. support agent</h1>
+      <p>Answers from the store's own policies, orders and live carrier status. Hands over to a person when the stakes are higher than it can stand behind.</p>
+    </div>
+  </div>
+  <div class="links">
+    <a href="https://github.com/AloneRider-pixel/kettle-and-co-support-agent" id="repo-link">Source</a>
+    <span id="mode-pill" class="pill">deterministic engine</span>
+  </div>
+</header>
+
+<main>
+  <section class="chat" aria-label="Conversation">
+    <div id="log" class="log"></div>
+    <div class="chips" id="chips"></div>
+    <form id="composer">
+      <input id="input" autocomplete="off" placeholder="Ask about an order or a policy, e.g. where is KC-10490?" aria-label="Your message" />
+      <button type="submit" id="send">Send</button>
+    </form>
+    <p class="hint">Orders you can try: KC-10428 delivered, KC-10490 in transit, KC-10455 carrier feed down, KC-10501 damaged, KC-10538 a $231 refund, KC-10520 already packed.</p>
+  </section>
+
+  <aside class="panel" aria-label="What the agent decided">
+    <h2>What it decided</h2>
+    <div id="decision" class="decision empty">Nothing yet. Send a message to see the decision, the evidence it used and the tools it called.</div>
+  </aside>
+</main>
+
+<footer>
+  <span>Demo store, invented data. <a href="/README.md" id="readme-link">How it works and what it measured</a></span>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
