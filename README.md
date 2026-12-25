@@ -52,6 +52,7 @@ What this does not measure: accuracy against anyone else's questions. The hidden
 ## What broke while building it
 
 - **The answer picked the wrong sentence.** Extractive scoring chose whichever sentence shared the most words with the question, so "what is your return window" answered with the exception clause and never the 30 day rule. Fixed by always leading with the section's first sentence, which is where the rule is stated, then adding the best-matching qualifier.
+
 - **A named order was handed over instead of looked up.** "where is KC-10530" matched no intent pattern, so it fell through to "no policy answers this" and escalated, while the order record sat there with the answer. Fixed: an unrecognised message that names an order is treated as a status question.
 - **A refund with no amount escaped the agent limit.** "I want my money back on KC-10538" has no figure to compare against $75, so the limit never fired. Fixed: an unstated refund is at least the order total, and the limit is checked against that.
 
@@ -81,3 +82,6 @@ api/chat.js       serverless endpoint with a per-IP throttle
 public/           the demo page
 eval/             two eval sets and the runner
 ```
+## Deploying it
+
+The live demo runs on a Render free web service: start command `node server.js`, no build step, no environment variables. Render created it from this repository's public URL, and a service created that way does not poll for changes. After a push, the running demo stays on the old commit until someone deploys it: open the service, choose Manual Deploy, then Deploy latest commit, and check that the commit it shows is the one you pushed. A demo that answers is not proof that it is running the current code.
