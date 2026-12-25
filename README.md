@@ -52,7 +52,6 @@ What this does not measure: accuracy against anyone else's questions. The hidden
 ## What broke while building it
 
 - **The answer picked the wrong sentence.** Extractive scoring chose whichever sentence shared the most words with the question, so "what is your return window" answered with the exception clause and never the 30 day rule. Fixed by always leading with the section's first sentence, which is where the rule is stated, then adding the best-matching qualifier.
-
 - **A named order was handed over instead of looked up.** "where is KC-10530" matched no intent pattern, so it fell through to "no policy answers this" and escalated, while the order record sat there with the answer. Fixed: an unrecognised message that names an order is treated as a status question.
 - **A refund with no amount escaped the agent limit.** "I want my money back on KC-10538" has no figure to compare against $75, so the limit never fired. Fixed: an unstated refund is at least the order total, and the limit is checked against that.
 
