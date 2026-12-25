@@ -1,6 +1,6 @@
 # Kettle & Co. support agent
 
-A customer support agent for an invented kitchenware store. It answers from the store's own policies, its order table and a live carrier status feed, and it hands the conversation to a person when the stakes are higher than it can stand behind. **Live demo:** https://kettle-and-co-support-agent.vercel.app
+A customer support agent for an invented kitchenware store. It answers from the store's own policies, its order table and a live carrier status feed, and it hands the conversation to a person when the stakes are higher than it can stand behind.
 
 Built for the AccioJob India AI Open, Round 2 (AI Engineer track, Build level). The store, its policies and its orders are invented for this build.
 
