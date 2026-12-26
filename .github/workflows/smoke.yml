@@ -1,0 +1,35 @@
+name: Smoke
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Start the server and ask it a real question
+        run: |
+          set -euo pipefail
+          node server.js > /tmp/server.log 2>&1 &
+          for i in $(seq 1 30); do
+            if (exec 3<>/dev/tcp/127.0.0.1/3000) 2>/dev/null; then echo "listening after ${i}s"; break; fi
+            sleep 1
+          done
+          out=$(curl -fsS -X POST http://127.0.0.1:3000/api/chat \
+            -H 'content-type: application/json' \
+            -d '{"message":"where is my order?","history":{}}')
+          echo "$out"
+          echo "$out" | grep -q '"reply"' || { echo "no reply field"; cat /tmp/server.log; exit 1; }
+          echo "$out" | grep -q '"citations"' || { echo "no citations field"; exit 1; }
+          echo "== eval numbers (reported, not gated) =="
+          node eval/run.js | tail -25
